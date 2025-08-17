@@ -151,4 +151,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
     clearCanvasButton.addEventListener('click', clearCanvas);
 
+    // Navigation Button Logic
+    const prevButton = document.getElementById('prev-button');
+    const nextButton = document.getElementById('next-button');
+    const hiraganaCharacters = Object.keys(hiraganaData);
+
+    prevButton.addEventListener('click', () => {
+        const currentIndex = hiraganaCharacters.indexOf(currentCharacter);
+        const newIndex = (currentIndex - 1 + hiraganaCharacters.length) % hiraganaCharacters.length;
+        selectCharacter(hiraganaCharacters[newIndex]);
+    });
+
+    nextButton.addEventListener('click', () => {
+        const currentIndex = hiraganaCharacters.indexOf(currentCharacter);
+        const newIndex = (currentIndex + 1) % hiraganaCharacters.length;
+        selectCharacter(hiraganaCharacters[newIndex]);
+    });
 });
