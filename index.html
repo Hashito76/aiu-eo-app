@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゆびさき あいうえお</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main-container">
+        <h1>ゆびさき あいうえお</h1>
+        
+        <div id="selection-grid">
+            <!-- ひらがな選択ボタンがJSによってここに追加されます -->
+        </div>
+
+        <div id="drill-area" class="hidden">
+            <div id="display-area">
+                <div id="character-display">あ</div>
+                <div id="word-display">あさひ</div>
+                <div id="illustration-idea">（ここにイラストのイメージが表示されます）</div>
+                <button id="play-sound-button">おとをきく</button>
+            </div>
+            <div id="callout-area">
+                「あ！あさひがのぼってきたよ。きらきら、きれいだね。おはよう！」
+            </div>
+            <div id="canvas-area">
+                <p>したの白いところになぞって書いてみよう！</p>
+                <canvas id="drawing-canvas" width="300" height="300"></canvas>
+                <button id="clear-canvas-button">けす</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
